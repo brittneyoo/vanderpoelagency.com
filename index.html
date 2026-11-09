@@ -48,7 +48,7 @@ h2{font-size:clamp(1.8rem,5.5vw,4.2rem);line-height:1.08;font-weight:500;margin:
 .ph{margin:26px 0 0;max-width:480px}
 .ph .pi{overflow:hidden;background:#000}
 .ph figcaption,.cred{font-size:10px;letter-spacing:.2em;text-transform:uppercase}
-.ph figcaption{margin-top:9px;color:var(--mute)}
+.ph figcaption{margin-top:9px;color:var(--mute);opacity:.7;font-size:9px}
 .ph img{width:100%;height:auto;display:block;transform:scale(1);transition:transform 9s ease-out}
 .ph.in img{transform:scale(1.04)}
 .redact{background:var(--fg);color:transparent;padding:0 .3em;transition:.6s;user-select:none}
@@ -77,7 +77,7 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 @keyframes kb{from{transform:scale(var(--s0)) translate(0,0)}to{transform:scale(var(--s1)) translate(var(--x),var(--y))}}
 .vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 45%,#000a 100%),linear-gradient(#0000 60%,#000b);mix-blend-mode:multiply}
 .cred{position:absolute;top:16px;right:20px;color:#fff;opacity:0;transition:opacity .8s;pointer-events:none;text-shadow:0 0 8px #000}
-.cred.on{opacity:.85}
+.cred.on{opacity:.55}
 .hud{position:absolute;left:24px;right:24px;bottom:calc(20px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:18px;color:#fff;font-size:11px;letter-spacing:.3em}
 .bar{flex:1;height:1px;background:#ffffff40;position:relative}
 .bar i{position:absolute;left:0;top:0;height:100%;width:100%;background:#fff;transform-origin:left;transform:scaleX(0)}
@@ -120,10 +120,10 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 <h2 class="f rv">Five disciplines for places people never forget.</h2>
 <div class="rv">
 <div class="rite"><div class="r">01</div><div><h3 class="f">Experience Design</h3><p>Whole journeys composed like a score. Light, sound, timing, silence. The visitor never sees the seams.</p><figure class="ph rv" style="--p:50% 55%"><div class="pi"><img loading="lazy" src="images/candle-room.jpg" alt="An audience seated around a spiral of candles inside a room of projected mountains"></div></figure></div></div>
-<div class="rite"><div class="r">02</div><div><h3 class="f">Signature Moments</h3><p>Arrivals, welcomes, farewells. People forget visits, but they never forget the moments that moved them.</p><p style="margin:22px 0 6px;color:var(--blood);font-size:11px;letter-spacing:.15em;text-transform:uppercase">The secret recipe: five ingredients that make people remember moments and never forget a place.</p><p style="margin:0;color:var(--fg);letter-spacing:.14em;text-transform:uppercase">Inspiration &middot; Awe &middot; Intellect &middot; Originality &middot; Emotion</p><figure class="ph rv" style="--p:50% 55%"><div class="pi"><img loading="lazy" src="images/signature-moment.jpg" alt="A circle of people holding hands around a DJ in a striped robe, with a guest filming on a phone, in a room lit in violet"></div><figcaption>Photo: Clément Morin (diskreet)</figcaption></figure></div></div>
+<div class="rite"><div class="r">02</div><div><h3 class="f">Signature Moments</h3><p>Arrivals, welcomes, farewells. People forget visits, but they never forget the moments that moved them.</p><p style="margin:22px 0 6px;color:var(--blood);font-size:11px;letter-spacing:.15em;text-transform:uppercase">The secret recipe: five ingredients that make people remember moments and never forget a place.</p><p style="margin:0;color:var(--fg);letter-spacing:.14em;text-transform:uppercase">Inspiration &middot; Awe &middot; Intellect &middot; Originality &middot; Emotion</p><figure class="ph rv" style="--p:50% 55%"><div class="pi"><img loading="lazy" src="images/signature-moment.jpg" alt="A circle of people holding hands around a DJ in a striped robe, with a guest filming on a phone, in a room lit in violet"></div><figcaption>Photo: Clément Morin</figcaption></figure></div></div>
 <div class="rite"><div class="r">03</div><div><h3 class="f">Brand Identity</h3><p>A name, a look and a voice that feel like the place itself. Identity built from the story, not pasted on top of it.</p><figure class="ph rv" style="--p:50% 50%"><div class="pi"><img loading="lazy" src="images/poster-hand.jpg" alt="A Nobel Prize Museum Science Today poster with a blue robotic hand"></div></figure></div></div>
-<div class="rite"><div class="r">04</div><div><h3 class="f">Membership &amp; Belonging</h3><p>Communities that return on their own. Not loyalty points. Initiation.</p><figure class="ph rv" style="--p:50% 55%"><div class="pi"><img loading="lazy" src="images/gathering.jpg" alt="A gathering of people in a circle around a speaker in a green striped shirt, lit in violet and blue"></div><figcaption>Photo: Clément Morin (diskreet)</figcaption></figure></div></div>
-<div class="rite"><div class="r">05</div><div><h3 class="f">Music, Artist Archive &amp; Bookings</h3><p>Sound that shapes the room, archives that keep an artist alive, and artists, DJs and live acts matched to the right place.</p><figure class="ph rv" style="--p:50% 50%"><div class="pi"><img loading="lazy" src="images/dj-blue.jpg" alt="A smiling DJ with headphones at the decks, lit in blue and violet"></div><figcaption>Photo: Clément Morin (diskreet)</figcaption></figure></div></div>
+<div class="rite"><div class="r">04</div><div><h3 class="f">Membership &amp; Belonging</h3><p>Communities that return on their own. Not loyalty points. Initiation.</p><figure class="ph rv" style="--p:50% 55%"><div class="pi"><img loading="lazy" src="images/gathering.jpg" alt="A gathering of people in a circle around a speaker in a green striped shirt, lit in violet and blue"></div><figcaption>Photo: Clément Morin</figcaption></figure></div></div>
+<div class="rite"><div class="r">05</div><div><h3 class="f">Music, Artist Archive &amp; Bookings</h3><p>Sound that shapes the room, archives that keep an artist alive, and artists, DJs and live acts matched to the right place.</p><figure class="ph rv" style="--p:50% 50%"><div class="pi"><img loading="lazy" src="images/dj-blue.jpg" alt="A smiling DJ with headphones at the decks, lit in blue and violet"></div><figcaption>Photo: Clément Morin</figcaption></figure></div></div>
 </div>
 </section>
 
@@ -174,7 +174,7 @@ function show(n){
   i=(n+sl.length)%sl.length;
   const c=sl[i];c.classList.remove('on');void c.offsetWidth;c.classList.add('on');
   st.classList.toggle('tall',c.hasAttribute('data-tall'));
-  if(c.hasAttribute('data-credit')){cred.textContent='Photo: Clément Morin (diskreet)';cred.classList.add('on')}else cred.classList.remove('on');
+  if(c.hasAttribute('data-credit')){cred.textContent='Photo: Clément Morin';cred.classList.add('on')}else cred.classList.remove('on');
   cnt.textContent=pad(i+1)+' / '+pad(sl.length);
   bar.classList.remove('go');void bar.offsetWidth;bar.classList.add('go');
   t=setTimeout(()=>show(i+1),4000);
