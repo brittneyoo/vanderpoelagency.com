@@ -62,7 +62,7 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1;filter:none;transform:none}}
 
 .reel{padding:12vh 0 12vh;border-block:1px solid var(--line);overflow:hidden}
-.stage{position:relative;width:min(92%,1080px);aspect-ratio:3/2;max-height:72vh;margin:0 auto;background:#000;overflow:hidden;cursor:pointer}
+.stage{position:relative;width:min(92%,960px,calc(74vh*1.3333));aspect-ratio:4/3;margin:0 auto;background:#000;overflow:hidden;cursor:pointer}
 .slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.8s ease}
 .slide.on{opacity:1}
 .slide img{width:100%;height:100%;object-fit:cover;object-position:var(--p);display:block;transform:scale(var(--s0))}
@@ -78,8 +78,6 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 @media (prefers-reduced-motion:reduce){.slide.on img{animation:none}.bar i.go{animation:none}}
 .brand{position:fixed;z-index:41;top:calc(18px + env(safe-area-inset-top,0px));left:24px;display:flex;align-items:center;color:var(--fg);text-decoration:none;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
 @media (max-width:520px){nav{font-size:10px;letter-spacing:.14em}nav a{margin-left:12px}.brand{letter-spacing:.14em;left:24px}.brand span{font-size:10px}}
-.slide.contain img{object-fit:contain}
-.slide .bg{position:absolute;left:-6%;top:-6%;width:112%;height:112%;object-fit:cover!important;filter:blur(30px) brightness(.45) saturate(1.2);transform:none!important;animation:none!important}
 </style>
 </head>
 <body>
@@ -122,7 +120,7 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 
 <div class="reel"><div class="num rv" style="text-align:center">( SHOWREEL )</div><div class="stage rv" id="stage"><figure class="slide on" style="--p:50% 55%;--s0:1.02;--s1:1.08;--x:1.5%;--y:0%"><img src="images/candle-room.jpg" alt="An audience seated around a spiral of candles inside a room of projected mountains"></figure>
 <figure class="slide" style="--p:50% 55%;--s0:1.02;--s1:1.08;--x:-1%;--y:1%"><img src="images/museum-audience.jpg" alt="A speaker addressing a seated audience in a blue-lit concrete hall with the Nobel Prize Museum logo projected on the wall"></figure>
-<figure class="slide contain" style="--p:50% 50%;--s0:1;--s1:1.04;--x:0%;--y:0%"><img class="bg" src="images/red-room.jpg" alt="" aria-hidden="true"><img src="images/red-room.jpg" alt="A DJ in a long robe on a rug, lit in red, with a crowd and candles in a room draped in tulle, under a glowing ring of lights"></figure>
+<figure class="slide" style="--p:50% 20%;--s0:1;--s1:1.04;--x:0%;--y:0%"><img src="images/red-room.jpg" alt="A DJ in a long robe on a rug, lit in red, with a crowd and candles in a room draped in tulle, under a glowing ring of lights"></figure>
 <figure class="slide" style="--p:50% 45%;--s0:1.08;--s1:1.02;--x:-1%;--y:1%"><img src="images/microphone.jpg" alt="A performer at a microphone, lit green against a flowing blue and gold projection"></figure>
 <figure class="slide" style="--p:50% 55%;--s0:1.02;--s1:1.08;--x:-1%;--y:-1%"><img src="images/purple-hall.jpg" alt="A packed hall lit in purple, with two speakers in front of projected forest scenes"></figure>
 <figure class="slide" style="--p:50% 50%;--s0:1.08;--s1:1.02;--x:1%;--y:-1%"><img src="images/posters.jpg" alt="Three Nobel Prize Museum Science Today posters with a blue hand on a teal background"></figure>
