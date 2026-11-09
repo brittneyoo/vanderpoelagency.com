@@ -78,12 +78,13 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 @media (prefers-reduced-motion:reduce){.slide.on img{animation:none}.bar i.go{animation:none}}
 .brand{position:fixed;z-index:41;top:calc(12px + env(safe-area-inset-top,0px));left:20px;display:flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
 .brand svg{display:block}
+@media (max-width:520px){nav{font-size:10px;letter-spacing:.14em}nav a{margin-left:12px}.brand{letter-spacing:.2em;left:16px}.brand span{font-size:10px}}
 </style>
 </head>
 <body>
 <div class="cur" id="cur"></div>
 <a class="brand" href="#" aria-label="Vanderpoel Agency, to the top"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><defs><radialGradient id="bg"><stop offset=".62" stop-color="#a3243a"/><stop offset="1" stop-color="#a3243a" stop-opacity="0"/></radialGradient></defs><circle cx="32" cy="32" r="31" fill="url(#bg)"/><circle cx="32" cy="32" r="20.5" fill="#d9d2c3"/><circle cx="32" cy="32" r="20" fill="#050405"/></svg><span>Vanderpoel</span></a>
-<nav><span></span><span><a href="#i">I</a><a href="#ii">II</a><a href="#iii">III</a></span></nav>
+<nav><span></span><span><a href="#ii">Services</a><a href="#iii">Method</a><a href="#contact">Contact</a></span></nav>
 
 <section class="hero" id="hero">
 <div class="eclipse"></div>
@@ -135,7 +136,7 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 </div>
 </section>
 
-<section class="cta">
+<section class="cta" id="contact">
 <div class="num rv">( GET IN TOUCH )</div>
 <div class="rv"><a class="f" href="mailto:hello@vanderpoelagency.com">Let's talk →</a></div>
 </section>
