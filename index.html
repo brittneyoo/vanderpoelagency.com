@@ -45,6 +45,9 @@ h2{font-size:clamp(1.8rem,5.5vw,4.2rem);line-height:1.08;font-weight:500;margin:
 .rite .r{font-size:11px;letter-spacing:.3em;color:var(--mute);padding-top:12px}
 .rite h3{margin:0 0 6px;font-size:clamp(1.4rem,3.4vw,2.4rem);font-weight:500}
 .rite p{margin:0;max-width:520px;color:var(--mute)}
+.ph{margin:26px 0 0;max-width:640px;aspect-ratio:16/7;overflow:hidden;background:#000}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:var(--p,50% 50%);display:block;transform:scale(1.03);transition:transform 9s ease-out}
+.ph.in img{transform:scale(1.1)}
 .redact{background:var(--fg);color:transparent;padding:0 .3em;transition:.6s;user-select:none}
 .redact:hover{background:transparent;color:var(--blood)}
 .void{height:70vh;display:grid;place-items:center;text-align:center;border-block:1px solid var(--line);position:relative;overflow:hidden;
@@ -111,11 +114,11 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 <div class="num rv">II. — OUR EXPERTISE</div>
 <h2 class="f rv">Five disciplines for places people never forget.</h2>
 <div class="rv">
-<div class="rite"><div class="r">01</div><div><h3 class="f">Experience Design</h3><p>Whole journeys composed like a score. Light, sound, timing, silence. The visitor never sees the seams.</p></div></div>
-<div class="rite"><div class="r">02</div><div><h3 class="f">Signature Moments</h3><p>Arrivals, welcomes, farewells. People forget visits, but they never forget the moments that moved them.</p><p style="margin:22px 0 6px;color:var(--blood);font-size:11px;letter-spacing:.15em;text-transform:uppercase">The secret recipe: five ingredients that make people remember moments and never forget a place.</p><p style="margin:0;color:var(--fg);letter-spacing:.14em;text-transform:uppercase">Inspiration &middot; Awe &middot; Intellect &middot; Originality &middot; Emotion</p></div></div>
-<div class="rite"><div class="r">03</div><div><h3 class="f">Brand Identity</h3><p>A name, a look and a voice that feel like the place itself. Identity built from the story, not pasted on top of it.</p></div></div>
-<div class="rite"><div class="r">04</div><div><h3 class="f">Membership &amp; Belonging</h3><p>Communities that return on their own. Not loyalty points. Initiation.</p></div></div>
-<div class="rite"><div class="r">05</div><div><h3 class="f">Music, Artist Archive &amp; Bookings</h3><p>Sound that shapes the room, archives that keep an artist alive, and artists, DJs and live acts matched to the right place.</p></div></div>
+<div class="rite"><div class="r">01</div><div><h3 class="f">Experience Design</h3><p>Whole journeys composed like a score. Light, sound, timing, silence. The visitor never sees the seams.</p><figure class="ph rv" style="--p:50% 55%"><img loading="lazy" src="images/candle-room.jpg" alt="An audience seated around a spiral of candles inside a room of projected mountains"></figure></div></div>
+<div class="rite"><div class="r">02</div><div><h3 class="f">Signature Moments</h3><p>Arrivals, welcomes, farewells. People forget visits, but they never forget the moments that moved them.</p><p style="margin:22px 0 6px;color:var(--blood);font-size:11px;letter-spacing:.15em;text-transform:uppercase">The secret recipe: five ingredients that make people remember moments and never forget a place.</p><p style="margin:0;color:var(--fg);letter-spacing:.14em;text-transform:uppercase">Inspiration &middot; Awe &middot; Intellect &middot; Originality &middot; Emotion</p><figure class="ph rv" style="--p:50% 55%"><img loading="lazy" src="images/purple-hall.jpg" alt="A packed hall lit in purple, with two speakers in front of projected forest scenes"></figure></div></div>
+<div class="rite"><div class="r">03</div><div><h3 class="f">Brand Identity</h3><p>A name, a look and a voice that feel like the place itself. Identity built from the story, not pasted on top of it.</p><figure class="ph rv" style="--p:50% 50%"><img loading="lazy" src="images/posters.jpg" alt="Three Nobel Prize Museum Science Today posters with a blue hand on a teal background"></figure></div></div>
+<div class="rite"><div class="r">04</div><div><h3 class="f">Membership &amp; Belonging</h3><p>Communities that return on their own. Not loyalty points. Initiation.</p><figure class="ph rv" style="--p:50% 55%"><img loading="lazy" src="images/museum-audience.jpg" alt="A speaker addressing a seated audience in a blue-lit concrete hall"></figure></div></div>
+<div class="rite"><div class="r">05</div><div><h3 class="f">Music, Artist Archive &amp; Bookings</h3><p>Sound that shapes the room, archives that keep an artist alive, and artists, DJs and live acts matched to the right place.</p><figure class="ph rv" style="--p:50% 50%"><img loading="lazy" src="images/violin-room.jpg" alt="A violinist and a keyboardist performing in an arched hall lit in red"></figure></div></div>
 </div>
 </section>
 
