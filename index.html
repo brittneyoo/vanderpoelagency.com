@@ -8,7 +8,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Jost:wght@300;400&display=swap">
 <style>
 :root{--bg:#050405;--fg:#d9d2c3;--mute:#7c766c;--blood:#a3243a;--line:#d9d2c322;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -16,12 +16,12 @@ box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:en
 :root[data-theme="light"]{--bg:#d9d2c3;--fg:#0b0809;--mute:#5a554c;--blood:#8b1e2d;--line:#0b080933}
 html{height:100%;scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:'Space Mono',monospace;font-size:13px;line-height:1.8;overflow-x:hidden;cursor:crosshair}
-.f{font-family:'Syne',system-ui,sans-serif;font-style:normal;font-weight:500;letter-spacing:-.02em}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Jost',sans-serif;font-size:13px;line-height:1.8;overflow-x:hidden;cursor:crosshair}
+.f{font-family:'Cormorant Garamond',Georgia,serif;font-style:normal;font-weight:500;letter-spacing:-.02em}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.09;z-index:60;animation:flick 1.2s steps(2) infinite;
 background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence baseFrequency='.8' numOctaves='3'/></filter><rect width='180' height='180' filter='url(%23n)'/></svg>")}
 @keyframes flick{50%{transform:translate(-2px,1px)}}
-nav{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;justify-content:space-between;padding:calc(18px + env(safe-area-inset-top,0px)) 24px 18px;mix-blend-mode:difference;color:#fff;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+nav{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;justify-content:space-between;padding:calc(18px + env(safe-area-inset-top,0px)) 24px 18px;mix-blend-mode:difference;color:#fff;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase}
 nav a{color:inherit;text-decoration:none;margin-left:18px}
 section{position:relative;padding:16vh 24px;max-width:1100px;margin:auto}
 .hero{max-width:none;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1cm;text-align:center;overflow:hidden;padding:10vh 24px 11vh}
@@ -32,23 +32,23 @@ box-shadow:0 0 0 2px #d9d2c344,0 0 80px 10px #a3243a88,0 0 240px 60px #a3243a44;
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes breathe{50%{transform:scale(1.02)}}
 .txt{position:relative;z-index:2;max-width:100%}
-.small{font-size:11px;letter-spacing:.5em;text-transform:uppercase;color:var(--mute)}
+.small{font-size:10.5px;letter-spacing:.5em;text-transform:uppercase;color:var(--mute)}
 h1{font-size:clamp(2rem,6.5vw,6rem);line-height:1;margin:18px 0;font-weight:700;letter-spacing:-.03em;text-transform:uppercase;mix-blend-mode:difference;color:#fff}
-.riddle{max-width:420px;margin:24px auto 0;color:var(--mute);font-size:12px}
+.riddle{max-width:420px;margin:24px auto 0;color:var(--mute);font-size:10.5px}
 .hid{position:absolute;left:0;right:0;top:calc(50% - 6vh + min(32vmin,270px) + 9vh);z-index:3;display:block;padding:0 8%;font-size:clamp(.8rem,2vw,1.2rem);letter-spacing:.3em;text-transform:uppercase;word-spacing:1.2em;color:var(--fg);text-align:center;pointer-events:none}
-.scroll{position:absolute;bottom:1.5vh;left:0;right:0;text-align:center;font-size:10px;letter-spacing:.5em;color:var(--mute);animation:pulse 3s infinite;z-index:2}
+.scroll{position:absolute;bottom:1.5vh;left:0;right:0;text-align:center;font-size:10.5px;letter-spacing:.5em;color:var(--mute);animation:pulse 3s infinite;z-index:2}
 @keyframes pulse{50%{opacity:.2}}
-.num{color:var(--blood);font-size:12px;letter-spacing:.4em;margin-bottom:22px}
+.num{color:var(--blood);font-size:10.5px;letter-spacing:.4em;margin-bottom:22px}
 h2{font-size:clamp(1.8rem,5.5vw,4.2rem);line-height:1.08;font-weight:500;margin:0 0 50px;max-width:880px}
 .rite{display:grid;grid-template-columns:90px 1fr;gap:14px;padding:34px 0;border-top:1px solid var(--line);transition:padding .5s,color .5s}
 .rite:hover{padding-left:18px;color:var(--blood)}
-.rite .r{font-size:11px;letter-spacing:.3em;color:var(--mute);padding-top:12px}
+.rite .r{font-size:10.5px;letter-spacing:.3em;color:var(--mute);padding-top:12px}
 .rite h3{margin:0 0 6px;font-size:clamp(1.4rem,3.4vw,2.4rem);font-weight:500}
 .rite p{margin:0;max-width:520px;color:var(--mute)}
 .ph{margin:26px 0 0;max-width:480px}
 .ph .pi{overflow:hidden;background:#000;aspect-ratio:4/3}
-.ph figcaption,.cred{font-size:10px;letter-spacing:.2em;text-transform:uppercase}
-.ph figcaption{margin-top:9px;color:var(--mute);opacity:.7;font-size:9px}
+.ph figcaption,.cred{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase}
+.ph figcaption{margin-top:9px;color:var(--mute);opacity:.7;font-size:10.5px}
 .ph img{width:100%;height:100%;object-fit:cover;object-position:var(--p,50% 50%);display:block;transform:scale(1);transition:transform 9s ease-out}
 .ph.in img{transform:scale(1.04)}
 .redact{background:var(--fg);color:transparent;padding:0 .3em;transition:.6s;user-select:none}
@@ -56,12 +56,12 @@ h2{font-size:clamp(1.8rem,5.5vw,4.2rem);line-height:1.08;font-weight:500;margin:
 .void{height:70vh;display:grid;place-items:center;text-align:center;border-block:1px solid var(--line);position:relative;overflow:hidden;
 background:radial-gradient(circle at 50% 50%,#a3243a33,transparent 55%)}
 .void::before{content:"";position:absolute;width:140vmax;height:140vmax;background:repeating-conic-gradient(from 0deg,#d9d2c308 0 3deg,transparent 3deg 9deg);animation:spin 90s linear infinite}
-.void div{position:relative;border:1px solid var(--fg);border-radius:99px;padding:18px 34px;letter-spacing:.4em;font-size:11px;text-transform:uppercase}
+.void div{position:relative;border:1px solid var(--fg);border-radius:99px;padding:18px 34px;letter-spacing:.4em;font-size:10.5px;text-transform:uppercase}
 .void small{position:absolute;bottom:18px;left:0;right:0;color:var(--mute);letter-spacing:.2em}
 .cta{text-align:center}
 .cta a{color:var(--fg);text-decoration:none;font-size:clamp(2rem,8vw,6rem);font-weight:700;display:inline-block;transition:letter-spacing .8s,color .4s}
 .cta a:hover{letter-spacing:.08em;color:var(--blood)}
-footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--mute);border-top:1px solid var(--line)}
+footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:10.5px;letter-spacing:.4em;text-transform:uppercase;color:var(--mute);border-top:1px solid var(--line)}
 .rv{opacity:0;filter:blur(12px);transform:translateY(30px);transition:1.4s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;filter:none;transform:none}
 .cur{position:fixed;width:26px;height:26px;border:1px solid var(--blood);border-radius:50%;pointer-events:none;z-index:70;transform:translate(-50%,-50%);transition:width .3s,height .3s;left:-50px;top:-50px}
@@ -80,19 +80,19 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 .clip .w{position:relative}
 .clip .pb{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:1px solid #fff;background:#0008;color:#fff;font-size:22px;cursor:pointer;display:grid;place-items:center;padding:0 0 0 4px;transition:opacity .4s}
 .clip .pb[hidden]{display:none}
-.clip .ce{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin:9px 0 0}
+.clip .ce{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin:9px 0 0}
 .clip video{display:block;width:100%;aspect-ratio:16/9;background:#000;object-fit:cover}
 .cred{position:absolute;top:16px;right:20px;color:#fff;opacity:0;transition:opacity .8s;pointer-events:none;text-shadow:0 0 8px #000}
 .cred.on{opacity:.55}
-.hud{position:absolute;left:24px;right:24px;bottom:calc(20px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:18px;color:#fff;font-size:11px;letter-spacing:.3em}
+.hud{position:absolute;left:24px;right:24px;bottom:calc(20px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:18px;color:#fff;font-size:10.5px;letter-spacing:.3em}
 .bar{flex:1;height:1px;background:#ffffff40;position:relative}
 .bar i{position:absolute;left:0;top:0;height:100%;width:100%;background:#fff;transform-origin:left;transform:scaleX(0)}
 .bar i.go{animation:fill 4s linear forwards}
 @keyframes fill{to{transform:scaleX(1)}}
 @media (max-width:700px){.stage{width:100%;aspect-ratio:4/5;max-height:none}.stage.tall{width:100%;aspect-ratio:3/4}}
 @media (prefers-reduced-motion:reduce){.slide.on img{animation:none}.bar i.go{animation:none}}
-.brand{position:fixed;z-index:41;top:calc(18px + env(safe-area-inset-top,0px));left:24px;display:flex;align-items:center;color:var(--fg);text-decoration:none;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
-@media (max-width:520px){nav{font-size:10px;letter-spacing:.14em}nav a{margin-left:12px}.brand{letter-spacing:.14em;left:24px}.brand span{font-size:10px}}
+.brand{position:fixed;z-index:41;top:calc(18px + env(safe-area-inset-top,0px));left:24px;display:flex;align-items:center;color:var(--fg);text-decoration:none;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase}
+@media (max-width:520px){nav{font-size:10.5px;letter-spacing:.14em}nav a{margin-left:12px}.brand{letter-spacing:.14em;left:24px}.brand span{font-size:10px}}
 
 /* ===== Quiet luxury overrides ===== */
 :root{--bg:#0d0c0b;--fg:#ece6da;--mute:#a79f92;--blood:#a3243a;--line:#ece6da26}
@@ -100,13 +100,13 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 body{font-family:'Jost','Helvetica Neue',Arial,sans-serif;font-weight:300;font-size:15px;line-height:1.9;cursor:auto}
 .f{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:0}
 body::after,.cur{display:none}
-nav{mix-blend-mode:normal;color:var(--fg);font-size:11px;letter-spacing:.32em;padding-bottom:36px;background:linear-gradient(var(--bg),transparent)}
+nav{mix-blend-mode:normal;color:var(--fg);font-size:10.5px;letter-spacing:.32em;padding-bottom:36px;background:linear-gradient(var(--bg),transparent)}
 .hero{gap:46px;padding:12vh 24px 12vh}
 .eclipse{width:min(66vmin,580px);background:#000;border:0;box-shadow:0 0 0 2px #d9d2c344,0 0 80px 10px #a3243a88,0 0 240px 60px #a3243a44;animation:breathe 7s ease-in-out infinite}
 .eclipse::before{content:"";position:absolute;inset:-14%;border-radius:50%;background:conic-gradient(from 0deg,transparent,#a3243a55,transparent 30%,#d9d2c322,transparent 60%,#a3243a66,transparent);filter:blur(18px);animation:spin 26s linear infinite;z-index:-1}
 h1{font-size:clamp(1.9rem,5vw,4.2rem);font-weight:300;letter-spacing:.24em;mix-blend-mode:normal;color:var(--fg);margin:24px 0}
 .small{font-size:10.5px;letter-spacing:.42em;color:var(--blood)}
-.riddle{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.3rem;line-height:1.6;max-width:520px;color:var(--mute)}
+.riddle{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;line-height:1.6;max-width:520px;color:var(--mute)}
 .riddle span{font-family:'Jost',sans-serif;font-style:normal}
 section{padding:20vh 24px;max-width:980px}
 h2{font-weight:300;font-size:clamp(1.9rem,3.8vw,3.1rem);line-height:1.22;margin:0 0 56px}
@@ -115,7 +115,7 @@ h2{font-weight:300;font-size:clamp(1.9rem,3.8vw,3.1rem);line-height:1.22;margin:
 .reel .num,.cta .num{justify-content:center}
 .rite{padding:42px 0}
 .rite:hover{padding-left:0;color:inherit}
-.rite .r{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.3rem;letter-spacing:.08em;color:var(--blood);padding-top:4px}
+.rite .r{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.3rem;letter-spacing:.08em;color:var(--blood);padding-top:4px}
 .rite h3{font-weight:400;font-size:clamp(1.5rem,2.6vw,2.1rem)}
 .rite p{font-size:14.5px}
 .reel{border-block:none;padding:12vh 0}
@@ -123,7 +123,7 @@ h2{font-weight:300;font-size:clamp(1.9rem,3.8vw,3.1rem);line-height:1.22;margin:
 .vig{opacity:.55}
 .rv{filter:none;transform:translateY(18px);transition:opacity 1.8s ease,transform 1.8s ease}
 .rv.in{filter:none;transform:none}
-.cta a{font-weight:300;font-style:italic;font-size:clamp(2.2rem,6vw,4.5rem);border-bottom:1px solid var(--blood);padding-bottom:6px}
+.cta a{font-weight:300;font-size:clamp(2.2rem,6vw,4.5rem);border-bottom:1px solid var(--blood);padding-bottom:6px}
 .cta a:hover{letter-spacing:0;color:var(--blood)}
 .clip{width:min(92%,1040px);padding-top:6vh}
 .clip .pb{border-color:var(--fg)}
@@ -168,7 +168,7 @@ footer{letter-spacing:.3em}
 <h2 class="f rv">Five disciplines for places people never forget.</h2>
 <div class="rv">
 <div class="rite"><div class="r">01</div><div><h3 class="f">Experience Design</h3><p>Whole journeys composed like a score. Light, sound, timing, silence. The visitor never sees the seams.</p></div></div>
-<div class="rite"><div class="r">02</div><div><h3 class="f">Signature Moments</h3><p>Arrivals, welcomes, farewells. People forget visits, but they never forget the moments that moved them.</p><p style="margin:22px 0 6px;color:var(--blood);font-size:11px;letter-spacing:.15em;text-transform:uppercase">The secret recipe: five ingredients that make people remember moments and never forget a place.</p><p style="margin:0;color:var(--fg);letter-spacing:.14em;text-transform:uppercase">Inspiration &middot; Awe &middot; Intellect &middot; Originality &middot; Emotion</p></div></div>
+<div class="rite"><div class="r">02</div><div><h3 class="f">Signature Moments</h3><p>Arrivals, welcomes, farewells. People forget visits, but they never forget the moments that moved them.</p><p style="margin:22px 0 6px;color:var(--blood);font-size:10.5px;letter-spacing:.15em;text-transform:uppercase">The secret recipe: five ingredients that make people remember moments and never forget a place.</p><p style="margin:0;color:var(--fg);letter-spacing:.14em;text-transform:uppercase">Inspiration &middot; Awe &middot; Intellect &middot; Originality &middot; Emotion</p></div></div>
 <div class="rite"><div class="r">03</div><div><h3 class="f">Brand Identity</h3><p>A name, a look and a voice that feel like the place itself. Identity built from the story, not pasted on top of it.</p></div></div>
 <div class="rite"><div class="r">04</div><div><h3 class="f">Membership &amp; Belonging</h3><p>Communities that return on their own. Not loyalty points. Initiation.</p></div></div>
 <div class="rite"><div class="r">05</div><div><h3 class="f">Music, Artist Archive &amp; Bookings</h3><p>Sound that shapes the room, archives that keep an artist alive, and artists, DJs and live acts matched to the right place.</p></div></div>
