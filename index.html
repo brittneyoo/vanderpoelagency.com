@@ -176,7 +176,7 @@ function show(n){
   i=(n+sl.length)%sl.length;
   const c=sl[i];c.classList.remove('on');void c.offsetWidth;c.classList.add('on');
   st.classList.toggle('tall',c.hasAttribute('data-tall'));
-  if(c.hasAttribute('data-credit')){cred.textContent='Photo: Clément Morin';cred.classList.add('on')}else cred.classList.remove('on');
+  if(c.hasAttribute('data-credit')){cred.textContent='';cred.classList.add('on')}else cred.classList.remove('on');
   cnt.textContent=pad(i+1)+' / '+pad(sl.length);
   bar.classList.remove('go');void bar.offsetWidth;bar.classList.add('go');
   t=setTimeout(()=>show(i+1),4000);
