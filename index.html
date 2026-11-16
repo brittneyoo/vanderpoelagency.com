@@ -102,9 +102,8 @@ body{font-family:'Jost','Helvetica Neue',Arial,sans-serif;font-weight:300;font-s
 body::after,.cur{display:none}
 nav{mix-blend-mode:normal;color:var(--fg);font-size:11px;letter-spacing:.32em;padding-bottom:36px;background:linear-gradient(var(--bg),transparent)}
 .hero{gap:46px;padding:15vh 24px 12vh}
-.eclipse{width:min(36vmin,310px);background:transparent;border:1px solid var(--blood);box-shadow:none;animation:none}
-.eclipse::before{display:none}
-.eclipse::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;border-radius:50%;background:var(--blood);transform:translate(-50%,-50%)}
+.eclipse{width:min(52vmin,440px);background:#000;border:0;box-shadow:0 0 0 1px #b8995f55,0 0 90px 8px #b8995f30,0 0 220px 50px #b8995f18;animation:breathe 9s ease-in-out infinite}
+.eclipse::before{content:"";position:absolute;inset:-14%;border-radius:50%;background:conic-gradient(from 0deg,transparent,#b8995f33,transparent 30%,#ece6da14,transparent 60%,#b8995f3d,transparent);filter:blur(22px);animation:spin 40s linear infinite;z-index:-1}
 h1{font-size:clamp(1.9rem,5vw,4.2rem);font-weight:300;letter-spacing:.24em;mix-blend-mode:normal;color:var(--fg);margin:24px 0}
 .small{font-size:10.5px;letter-spacing:.42em;color:var(--blood)}
 .riddle{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.3rem;line-height:1.6;max-width:520px;color:var(--mute)}
@@ -203,6 +202,9 @@ footer{letter-spacing:.3em}
 <script>
 const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+const T=document.getElementById('title'),orig=T.textContent,ch='·+○◦|/–';let n=0;
+const sc=setInterval(()=>{T.textContent=orig.split('').map((c,i)=>c===' '||i<n?c:ch[Math.floor(Math.random()*ch.length)]).join('');n+=.4;if(n>orig.length){T.textContent=orig;clearInterval(sc)}},80);
 
 (function(){
 const sl=[...document.querySelectorAll('.slide')],bar=document.getElementById('bar'),cnt=document.getElementById('cnt'),cred=document.getElementById('cred'),st=document.getElementById('stage');
