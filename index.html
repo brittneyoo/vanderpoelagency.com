@@ -8,7 +8,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;700&family=Space+Mono&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400&display=swap">
 <style>
 :root{--bg:#050405;--fg:#d9d2c3;--mute:#7c766c;--blood:#a3243a;--line:#d9d2c322;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -93,6 +93,45 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 @media (prefers-reduced-motion:reduce){.slide.on img{animation:none}.bar i.go{animation:none}}
 .brand{position:fixed;z-index:41;top:calc(18px + env(safe-area-inset-top,0px));left:24px;display:flex;align-items:center;color:var(--fg);text-decoration:none;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
 @media (max-width:520px){nav{font-size:10px;letter-spacing:.14em}nav a{margin-left:12px}.brand{letter-spacing:.14em;left:24px}.brand span{font-size:10px}}
+
+/* ===== Quiet luxury overrides ===== */
+:root{--bg:#0d0c0b;--fg:#ece6da;--mute:#a79f92;--blood:#b8995f;--line:#ece6da26}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eee9df;--fg:#1b1917;--mute:#6b645a;--blood:#8c6c35;--line:#1b191728}}
+body{font-family:'Jost','Helvetica Neue',Arial,sans-serif;font-weight:300;font-size:15px;line-height:1.9;cursor:auto}
+.f{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:0}
+body::after,.cur{display:none}
+nav{mix-blend-mode:normal;color:var(--fg);font-size:11px;letter-spacing:.32em;padding-bottom:36px;background:linear-gradient(var(--bg),transparent)}
+.hero{gap:46px;padding:15vh 24px 12vh}
+.eclipse{width:min(36vmin,310px);background:transparent;border:1px solid var(--blood);box-shadow:none;animation:none}
+.eclipse::before{display:none}
+.eclipse::after{content:"";position:absolute;left:50%;top:50%;width:7px;height:7px;border-radius:50%;background:var(--blood);transform:translate(-50%,-50%)}
+h1{font-size:clamp(1.9rem,5vw,4.2rem);font-weight:300;letter-spacing:.24em;mix-blend-mode:normal;color:var(--fg);margin:24px 0}
+.small{font-size:10.5px;letter-spacing:.42em;color:var(--blood)}
+.riddle{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.3rem;line-height:1.6;max-width:520px;color:var(--mute)}
+.riddle span{font-family:'Jost',sans-serif;font-style:normal}
+section{padding:20vh 24px;max-width:980px}
+h2{font-weight:300;font-size:clamp(1.9rem,3.8vw,3.1rem);line-height:1.22;margin:0 0 56px}
+.num{display:flex;align-items:center;gap:16px;font-size:10.5px;letter-spacing:.38em;text-transform:uppercase;margin-bottom:34px}
+.num::after{content:"";width:48px;height:1px;background:var(--blood);opacity:.6}
+.reel .num,.cta .num{justify-content:center}
+.rite{padding:42px 0}
+.rite:hover{padding-left:0;color:inherit}
+.rite .r{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.3rem;letter-spacing:.08em;color:var(--blood);padding-top:4px}
+.rite h3{font-weight:400;font-size:clamp(1.5rem,2.6vw,2.1rem)}
+.rite p{font-size:14.5px}
+.reel{border-block:none;padding:12vh 0}
+.stage::after{content:"";position:absolute;inset:14px;border:1px solid #ffffff30;pointer-events:none;z-index:3}
+.vig{opacity:.55}
+.rv{filter:none;transform:translateY(18px);transition:opacity 1.8s ease,transform 1.8s ease}
+.rv.in{filter:none;transform:none}
+.cta a{font-weight:300;font-style:italic;font-size:clamp(2.2rem,6vw,4.5rem);border-bottom:1px solid var(--blood);padding-bottom:6px}
+.cta a:hover{letter-spacing:0;color:var(--blood)}
+.clip{width:min(92%,1040px);padding-top:6vh}
+.clip .pb{border-color:var(--fg)}
+.orn{display:flex;flex-direction:column;align-items:center;height:150px}
+.orn::before,.orn::after{content:"";width:1px;flex:1;background:var(--line)}
+.orn i{display:block;width:7px;height:7px;border:1px solid var(--blood);transform:rotate(45deg);margin:10px 0}
+footer{letter-spacing:.3em}
 </style>
 </head>
 <body>
@@ -117,12 +156,14 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 
 <div class="clip rv"><div class="w"><video id="clipv" poster="poster.jpg" muted loop playsinline autoplay preload="auto" aria-label="A dancer in silhouette against a yellow wall of framed photographs, with colourful projections washing over the wall"><source src="interaction.webm" type="video/webm"><source src="interaction.mp4" type="video/mp4"></video><button class="pb" id="clipb" type="button" aria-label="Play video">&#9654;</button></div><p class="ce" id="clipe" hidden></p></div>
 
+<div class="orn" aria-hidden="true"><i></i></div>
 <section id="i">
 <div class="num rv">I. — THE PREMISE</div>
 <h2 class="f rv">People forget what they saw. They never forget what <span style="color:var(--blood)">changed</span> in them.</h2>
 <p class="rv" style="max-width:520px;color:var(--mute)">Ten years shaping identities, brands and institutions has taught us one thing: a visit is a small initiation. We build the story, the threshold and the moment of arrival. That is how a stranger becomes a member of your brand and your community.</p>
 </section>
 
+<div class="orn" aria-hidden="true"><i></i></div>
 <section id="ii">
 <div class="num rv">II. — OUR EXPERTISE</div>
 <h2 class="f rv">Five disciplines for places people never forget.</h2>
@@ -135,9 +176,11 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 </div>
 </section>
 
-<div class="reel"><div class="num rv" style="text-align:center">( PORTFOLIO )</div><div class="stage rv" id="stage"><figure class="slide on" style="--p:52% 50%;--s0:1.02;--s1:1.08;--x:-1%;--y:0%"><img src="images/candle-room.jpg" alt="An audience seated around a spiral of candles inside a room of projected mountains"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:0%;--y:0%"><img src="images/signature-lichen.jpg" alt="A performer's face and body covered in a projection of gold and violet lichen"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:-1%;--y:0%"><img src="images/violin-room.jpg" alt="A violinist and a keyboardist performing in an arched hall lit in red, with a hanging lantern and an audience in the foreground"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:-1%;--y:0%"><img src="images/sax-blue.jpg" alt="A saxophonist in a beam of light in an arched hall washed in blue, with an audience in the foreground"></figure><figure class="slide" data-tall style="--p:50% 50%;--s0:1;--s1:1.04;--x:0%;--y:0%"><img src="images/red-room.jpg" alt="A DJ in a long robe on a rug, lit in red, with a crowd and candles in a room draped in tulle, under a glowing ring of lights"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:0%;--y:0%"><img src="images/studio-live.jpg" alt="A DJ booth in silhouette in front of a video wall showing a neon STUDIO LIVE sign and graffiti, with a crowd in the foreground"></figure><figure class="slide" style="--p:50% 40%;--s0:1.02;--s1:1.08;--x:1%;--y:0%"><img src="images/dj-hands.jpg" alt="A hand in a black lace sleeve turning a knob on a DJ controller, in warm light"></figure>
+<div class="orn" aria-hidden="true"><i></i></div>
+<div class="reel"><div class="num rv" style="text-align:center">Portfolio</div><div class="stage rv" id="stage"><figure class="slide on" style="--p:52% 50%;--s0:1.02;--s1:1.08;--x:-1%;--y:0%"><img src="images/candle-room.jpg" alt="An audience seated around a spiral of candles inside a room of projected mountains"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:0%;--y:0%"><img src="images/signature-lichen.jpg" alt="A performer's face and body covered in a projection of gold and violet lichen"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:-1%;--y:0%"><img src="images/violin-room.jpg" alt="A violinist and a keyboardist performing in an arched hall lit in red, with a hanging lantern and an audience in the foreground"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:-1%;--y:0%"><img src="images/sax-blue.jpg" alt="A saxophonist in a beam of light in an arched hall washed in blue, with an audience in the foreground"></figure><figure class="slide" data-tall style="--p:50% 50%;--s0:1;--s1:1.04;--x:0%;--y:0%"><img src="images/red-room.jpg" alt="A DJ in a long robe on a rug, lit in red, with a crowd and candles in a room draped in tulle, under a glowing ring of lights"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:0%;--y:0%"><img src="images/studio-live.jpg" alt="A DJ booth in silhouette in front of a video wall showing a neon STUDIO LIVE sign and graffiti, with a crowd in the foreground"></figure><figure class="slide" style="--p:50% 40%;--s0:1.02;--s1:1.08;--x:1%;--y:0%"><img src="images/dj-hands.jpg" alt="A hand in a black lace sleeve turning a knob on a DJ controller, in warm light"></figure>
 <div class="vig"></div><div class="cred" id="cred"></div><div class="hud"><span id="cnt">01 / 07</span><span class="bar"><i id="bar"></i></span></div></div></div>
 
+<div class="orn" aria-hidden="true"><i></i></div>
 <section id="iii">
 <div class="num rv">III. — THE VANDERPOEL AGENCY METHOD</div>
 <h2 class="f rv">From core to community.</h2>
@@ -149,8 +192,9 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 </div>
 </section>
 
+<div class="orn" aria-hidden="true"><i></i></div>
 <section class="cta" id="contact">
-<div class="num rv">( GET IN TOUCH )</div>
+<div class="num rv">Get in touch</div>
 <div class="rv"><a class="f" href="mailto:hello@vanderpoelagency.com">Let's talk →</a></div>
 </section>
 
@@ -159,12 +203,6 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 <script>
 const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-const h=document.getElementById('hero'),cur=document.getElementById('cur');
-function mv(x,y){const r=h.getBoundingClientRect();h.style.setProperty('--mx',(x-r.left)+'px');h.style.setProperty('--my',(y-r.top)+'px');cur.style.left=x+'px';cur.style.top=y+'px'}
-addEventListener('pointermove',e=>mv(e.clientX,e.clientY));
-let t=0;setInterval(()=>{if(!matchMedia('(hover:hover)').matches){t+=.03;mv(innerWidth/2+Math.cos(t)*innerWidth*.3,innerHeight/2+Math.sin(t*1.3)*innerHeight*.25)}},40);
-const T=document.getElementById('title'),orig=T.textContent,ch='▓▒░/\\|+*·';let n=0;
-const sc=setInterval(()=>{T.textContent=orig.split('').map((c,i)=>c===' '||i<n?c:ch[Math.floor(Math.random()*ch.length)]).join('');n+=.5;if(n>orig.length){T.textContent=orig;clearInterval(sc)}},60);
 
 (function(){
 const sl=[...document.querySelectorAll('.slide')],bar=document.getElementById('bar'),cnt=document.getElementById('cnt'),cred=document.getElementById('cred'),st=document.getElementById('stage');
