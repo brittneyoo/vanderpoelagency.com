@@ -95,15 +95,15 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 @media (max-width:520px){nav{font-size:10px;letter-spacing:.14em}nav a{margin-left:12px}.brand{letter-spacing:.14em;left:24px}.brand span{font-size:10px}}
 
 /* ===== Quiet luxury overrides ===== */
-:root{--bg:#0d0c0b;--fg:#ece6da;--mute:#a79f92;--blood:#b8995f;--line:#ece6da26}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eee9df;--fg:#1b1917;--mute:#6b645a;--blood:#8c6c35;--line:#1b191728}}
+:root{--bg:#0d0c0b;--fg:#ece6da;--mute:#a79f92;--blood:#a3243a;--line:#ece6da26}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eee9df;--fg:#1b1917;--mute:#6b645a;--blood:#8b1e2d;--line:#1b191728}}
 body{font-family:'Jost','Helvetica Neue',Arial,sans-serif;font-weight:300;font-size:15px;line-height:1.9;cursor:auto}
 .f{font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:0}
 body::after,.cur{display:none}
 nav{mix-blend-mode:normal;color:var(--fg);font-size:11px;letter-spacing:.32em;padding-bottom:36px;background:linear-gradient(var(--bg),transparent)}
-.hero{gap:46px;padding:15vh 24px 12vh}
-.eclipse{width:min(52vmin,440px);background:#000;border:0;box-shadow:0 0 0 1px #b8995f55,0 0 90px 8px #b8995f30,0 0 220px 50px #b8995f18;animation:breathe 9s ease-in-out infinite}
-.eclipse::before{content:"";position:absolute;inset:-14%;border-radius:50%;background:conic-gradient(from 0deg,transparent,#b8995f33,transparent 30%,#ece6da14,transparent 60%,#b8995f3d,transparent);filter:blur(22px);animation:spin 40s linear infinite;z-index:-1}
+.hero{gap:46px;padding:12vh 24px 12vh}
+.eclipse{width:min(66vmin,580px);background:#000;border:0;box-shadow:0 0 0 2px #d9d2c344,0 0 80px 10px #a3243a88,0 0 240px 60px #a3243a44;animation:breathe 7s ease-in-out infinite}
+.eclipse::before{content:"";position:absolute;inset:-14%;border-radius:50%;background:conic-gradient(from 0deg,transparent,#a3243a55,transparent 30%,#d9d2c322,transparent 60%,#a3243a66,transparent);filter:blur(18px);animation:spin 26s linear infinite;z-index:-1}
 h1{font-size:clamp(1.9rem,5vw,4.2rem);font-weight:300;letter-spacing:.24em;mix-blend-mode:normal;color:var(--fg);margin:24px 0}
 .small{font-size:10.5px;letter-spacing:.42em;color:var(--blood)}
 .riddle{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:1.3rem;line-height:1.6;max-width:520px;color:var(--mute)}
