@@ -33,7 +33,7 @@ box-shadow:0 0 0 2px #d9d2c344,0 0 80px 10px #a3243a88,0 0 240px 60px #a3243a44;
 @keyframes breathe{50%{transform:scale(1.02)}}
 .txt{position:relative;z-index:2;max-width:100%}
 .small{font-size:11px;letter-spacing:.5em;text-transform:uppercase;color:var(--mute)}
-h1{font-size:clamp(2rem,6.5vw,6rem);line-height:1;margin:18px 0;font-weight:700;letter-spacing:-.03em;text-transform:uppercase;mix-blend-mode:normal;color:#9a1b30}
+h1{font-size:clamp(2rem,6.5vw,6rem);line-height:1;margin:18px 0;font-weight:700;letter-spacing:-.03em;text-transform:uppercase;mix-blend-mode:normal;color:#7d1424}
 .riddle{max-width:420px;margin:24px auto 0;color:var(--mute);font-size:12px}
 .hid{position:absolute;left:0;right:0;top:calc(50% - 6vh + min(32vmin,270px) + 9vh);z-index:3;display:block;padding:0 8%;font-size:clamp(.8rem,2vw,1.2rem);letter-spacing:.3em;text-transform:uppercase;word-spacing:1.2em;color:var(--fg);text-align:center;pointer-events:none}
 .scroll{position:absolute;bottom:1.5vh;left:0;right:0;text-align:center;font-size:10px;letter-spacing:.5em;color:var(--mute);animation:pulse 3s infinite;z-index:2}
@@ -95,43 +95,7 @@ footer{padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));display:fl
 @media (max-width:520px){nav{font-size:10px;letter-spacing:.14em}nav a{margin-left:12px}.brand{letter-spacing:.14em;left:24px}.brand span{font-size:10px}}
 
 .o{display:inline-block;width:.74em;height:.74em;border-radius:50%;background:conic-gradient(from 0deg,#000,#3a0b14 25%,#000 50%,#1c1b1a 75%,#000);box-shadow:0 0 0 .02em #d9d2c366,0 0 .35em .06em #a3243a99,0 0 .9em .2em #a3243a44;margin:0 .04em;vertical-align:baseline;animation:breathe 7s ease-in-out infinite}
-h1::after{content:"";display:block;width:64px;height:1px;background:#9a1b30;margin:26px auto 0}
-
-.orn{display:flex;flex-direction:column;align-items:center;height:140px}
-.orn::before,.orn::after{content:"";width:1px;flex:1;background:var(--line)}
-.orn svg{display:block;margin:12px 0;color:var(--blood);flex:none}
-.stage::after{content:"";position:absolute;inset:14px;border:1px solid #ffffff30;pointer-events:none;z-index:3}
-section .num{display:flex;align-items:center;gap:16px}
-section .num::after{content:"";width:48px;height:1px;background:var(--blood);opacity:.6}
-.cta a{border-bottom:1px solid var(--blood);padding-bottom:6px}
-footer{border-top:1px solid var(--line)}
-
-body{font-size:16px;line-height:1.85}
-nav,.brand{font-size:13px}
-.small{font-size:13px}
-.riddle{font-size:15px;max-width:520px}
-.riddle span{font-size:12px!important}
-.num{font-size:14px}
-.rite .r{font-size:13px}
-.ph figcaption,.cred,.clip .ce,.scroll,footer{font-size:12px}
-.hud,.void div{font-size:13px}
-@media (max-width:520px){nav,.brand,.brand span{font-size:11px}body{font-size:15px}}
-
-/* readability */
-:root{--mute:#b3ada1}
-body{font-size:18px;line-height:1.85}
-nav,.brand{font-size:14px}
-.small{font-size:14px;color:#c9c3b6}
-.riddle{font-size:18px;max-width:560px;color:#d9d2c3}
-.riddle span{font-size:13px!important}
-.num{font-size:15px}
-.rite .r{font-size:15px}
-.rite p,section p{font-size:18px;color:#c9c3b6}
-.ph figcaption,.cred,.clip .ce,.scroll,footer{font-size:13px}
-.hud,.void div{font-size:14px}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--mute:#4a453d}}
-:root[data-theme="light"]{--mute:#4a453d}
-@media (max-width:520px){body{font-size:17px}.rite p,section p,.riddle{font-size:17px}nav,.brand,.brand span{font-size:12px}}
+h1::after{content:"";display:block;width:64px;height:1px;background:#7d1424;margin:26px auto 0}
 </style>
 </head>
 <body>
@@ -156,31 +120,27 @@ nav,.brand{font-size:14px}
 
 <div class="clip rv"><div class="w"><video id="clipv" poster="poster.jpg" muted loop playsinline autoplay preload="auto" aria-label="A dancer in silhouette against a yellow wall of framed photographs, with colourful projections washing over the wall"><source src="interaction.webm" type="video/webm"><source src="interaction.mp4" type="video/mp4"></video><button class="pb" id="clipb" type="button" aria-label="Play video">&#9654;</button></div><p class="ce" id="clipe" hidden></p></div>
 
-<div class="orn" aria-hidden="true"><svg viewBox="0 0 40 40" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1"><rect x="9" y="9" width="22" height="22"/><rect x="9" y="9" width="22" height="22" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="3.2"/></svg></div>
 <section id="i">
 <div class="num rv">I. — THE PREMISE</div>
 <h2 class="f rv">People forget what they saw. They never forget what <span style="color:var(--blood)">changed</span> in them.</h2>
 <p class="rv" style="max-width:520px;color:var(--mute)">Ten years shaping identities, brands and institutions has taught us one thing: a visit is a small initiation. We build the story, the threshold and the moment of arrival. That is how a stranger becomes a member of your brand and your community.</p>
 </section>
 
-<div class="orn" aria-hidden="true"><svg viewBox="0 0 40 40" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1"><rect x="9" y="9" width="22" height="22"/><rect x="9" y="9" width="22" height="22" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="3.2"/></svg></div>
 <section id="ii">
 <div class="num rv">II. — OUR EXPERTISE</div>
 <h2 class="f rv">Five disciplines for places people never forget.</h2>
 <div class="rv">
 <div class="rite"><div class="r">01</div><div><h3 class="f">Experience Design</h3><p>Whole journeys composed like a score. Light, sound, timing, silence. The visitor never sees the seams.</p></div></div>
-<div class="rite"><div class="r">02</div><div><h3 class="f">Signature Moments</h3><p>Arrivals, welcomes, farewells. People forget visits, but they never forget the moments that moved them.</p><p style="margin:22px 0 6px;color:var(--blood);font-size:13px;letter-spacing:.12em;text-transform:uppercase">The secret recipe: five ingredients that make people remember moments and never forget a place.</p><p style="margin:0;color:var(--fg);letter-spacing:.14em;text-transform:uppercase">Inspiration &middot; Awe &middot; Intellect &middot; Originality &middot; Emotion</p></div></div>
+<div class="rite"><div class="r">02</div><div><h3 class="f">Signature Moments</h3><p>Arrivals, welcomes, farewells. People forget visits, but they never forget the moments that moved them.</p><p style="margin:22px 0 6px;color:var(--blood);font-size:11px;letter-spacing:.15em;text-transform:uppercase">The secret recipe: five ingredients that make people remember moments and never forget a place.</p><p style="margin:0;color:var(--fg);letter-spacing:.14em;text-transform:uppercase">Inspiration &middot; Awe &middot; Intellect &middot; Originality &middot; Emotion</p></div></div>
 <div class="rite"><div class="r">03</div><div><h3 class="f">Brand Identity</h3><p>A name, a look and a voice that feel like the place itself. Identity built from the story, not pasted on top of it.</p></div></div>
 <div class="rite"><div class="r">04</div><div><h3 class="f">Membership &amp; Belonging</h3><p>Communities that return on their own. Not loyalty points. Initiation.</p></div></div>
 <div class="rite"><div class="r">05</div><div><h3 class="f">Music, Artist Archive &amp; Bookings</h3><p>Sound that shapes the room, archives that keep an artist alive, and artists, DJs and live acts matched to the right place.</p></div></div>
 </div>
 </section>
 
-<div class="orn" aria-hidden="true"><svg viewBox="0 0 40 40" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1"><rect x="9" y="9" width="22" height="22"/><rect x="9" y="9" width="22" height="22" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="3.2"/></svg></div>
 <div class="reel"><div class="num rv" style="text-align:center">( PORTFOLIO )</div><div class="stage rv" id="stage"><figure class="slide on" style="--p:52% 50%;--s0:1.02;--s1:1.08;--x:-1%;--y:0%"><img src="images/candle-room.jpg" alt="An audience seated around a spiral of candles inside a room of projected mountains"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:0%;--y:0%"><img src="images/signature-lichen.jpg" alt="A performer's face and body covered in a projection of gold and violet lichen"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:-1%;--y:0%"><img src="images/violin-room.jpg" alt="A violinist and a keyboardist performing in an arched hall lit in red, with a hanging lantern and an audience in the foreground"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:-1%;--y:0%"><img src="images/sax-blue.jpg" alt="A saxophonist in a beam of light in an arched hall washed in blue, with an audience in the foreground"></figure><figure class="slide" data-tall style="--p:50% 50%;--s0:1;--s1:1.04;--x:0%;--y:0%"><img src="images/red-room.jpg" alt="A DJ in a long robe on a rug, lit in red, with a crowd and candles in a room draped in tulle, under a glowing ring of lights"></figure><figure class="slide" style="--p:50% 50%;--s0:1.02;--s1:1.08;--x:0%;--y:0%"><img src="images/studio-live.jpg" alt="A DJ booth in silhouette in front of a video wall showing a neon STUDIO LIVE sign and graffiti, with a crowd in the foreground"></figure><figure class="slide" style="--p:50% 40%;--s0:1.02;--s1:1.08;--x:1%;--y:0%"><img src="images/dj-hands.jpg" alt="A hand in a black lace sleeve turning a knob on a DJ controller, in warm light"></figure>
 <div class="vig"></div><div class="cred" id="cred"></div><div class="hud"><span id="cnt">01 / 07</span><span class="bar"><i id="bar"></i></span></div></div></div>
 
-<div class="orn" aria-hidden="true"><svg viewBox="0 0 40 40" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1"><rect x="9" y="9" width="22" height="22"/><rect x="9" y="9" width="22" height="22" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="3.2"/></svg></div>
 <section id="iii">
 <div class="num rv">III. — THE VANDERPOEL AGENCY METHOD</div>
 <h2 class="f rv">From core to community.</h2>
@@ -192,7 +152,6 @@ nav,.brand{font-size:14px}
 </div>
 </section>
 
-<div class="orn" aria-hidden="true"><svg viewBox="0 0 40 40" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1"><rect x="9" y="9" width="22" height="22"/><rect x="9" y="9" width="22" height="22" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="3.2"/></svg></div>
 <section class="cta" id="contact">
 <div class="num rv">( GET IN TOUCH )</div>
 <div class="rv"><a class="f" href="mailto:hello@vanderpoelagency.com">Let's talk →</a></div>
