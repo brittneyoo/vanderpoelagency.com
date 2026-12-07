@@ -180,6 +180,26 @@ h1::after{content:"";display:block;width:64px;height:1px;background:#7d1424;marg
 @media(max-width:360px){.brand span{font-size:9.5px;letter-spacing:.04em}nav{font-size:9.5px;letter-spacing:.04em}nav a{margin-left:7px}}
 @media(max-width:520px){.brand .ag{display:none}.brand span{font-size:12px;letter-spacing:.14em}}
 @media(max-width:340px){.brand{display:none}}
+.pform{max-width:680px;margin:90px auto 0;text-align:left}
+.pform h2{font-size:clamp(1.6rem,4vw,2.6rem);font-weight:500;margin:0 0 14px}
+.pf-lead{color:var(--mute);margin:0 0 34px;font-size:17px}
+.pform form{display:grid;gap:22px}
+.pform label{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#b9b3a7}
+.pform input,.pform textarea,.pform select{display:block;width:100%;margin-top:8px;background:transparent;border:0;border-bottom:1px solid #d9d2c340;color:var(--fg);font:inherit;font-size:17px;letter-spacing:0;text-transform:none;padding:10px 0;border-radius:0;outline:0;transition:border-color .3s}
+.pform textarea{border:1px solid #d9d2c340;padding:12px;resize:vertical}
+.pform input:focus,.pform textarea:focus,.pform select:focus{border-color:var(--blood)}
+.pf-row{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.pf-voice{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.pf-voice select{width:auto;margin:0;padding:8px 10px;border:1px solid #d9d2c340;background:#0a090a;font-size:14px}
+.pf-note{flex-basis:100%;font-size:13px;color:var(--mute)}
+.pf-btn{justify-self:start;background:var(--blood);color:#fff;border:1px solid var(--blood);font:inherit;font-size:14px;letter-spacing:.2em;text-transform:uppercase;padding:14px 30px;cursor:pointer;transition:background .3s,color .3s}
+.pf-btn:hover{background:transparent;color:var(--fg)}
+.pf-btn.ghost{background:transparent;color:var(--fg);border-color:#d9d2c360;padding:12px 22px}
+.pf-btn.live{border-color:var(--blood);color:#ff5a72}
+.pf-ok{color:var(--fg);margin:0}.pf-err{color:#ff5a72;margin:0}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+@media(max-width:700px){.pf-row{grid-template-columns:1fr}}
+@media(prefers-color-scheme:light){.pform input,.pform textarea{border-color:#2a242040}.pf-btn.ghost{color:#2a2420;border-color:#2a242060}.pf-voice select{background:#d9d2c3;color:#2a2420}}
 </style>
 </head>
 <body>
@@ -278,7 +298,51 @@ h1::after{content:"";display:block;width:64px;height:1px;background:#7d1424;marg
 <section class="cta" id="contact">
 <div class="num rv">( GET IN TOUCH )</div>
 <div class="rv"><a class="f" href="mailto:hello@vanderpoelagency.com">Let's talk →</a></div>
+<div class="pform rv" id="project">
+<h2 class="f">Tell us about your project</h2>
+<p class="pf-lead">Say it out loud or write it down. A few words is enough. We reply within two working days.</p>
+<form name="project" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" id="pf">
+<input type="hidden" name="form-name" value="project">
+<p class="hp" aria-hidden="true"><label>Do not fill this in <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<div class="pf-voice" id="pfvoice" hidden>
+<button type="button" id="pfspeak" class="pf-btn ghost">&#9679; Speak your project</button>
+<select id="pflang" aria-label="Language"><option value="en-US">English</option><option value="sv-SE">Svenska</option></select>
+<span class="pf-note">Your browser turns your voice into text. Nothing is saved or sent until you press Send.</span>
+</div>
+<label>Your project, in your own words<textarea name="message" rows="6" id="pfmsg" required></textarea></label>
+<div class="pf-row"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label></div>
+<div class="pf-row"><label>The occasion<input name="occasion" placeholder="Gala, launch, concert, workshop..."></label><label>When and where<input name="when_where"></label></div>
+<label>Roughly how many guests<input name="guests" inputmode="numeric"></label>
+
+
+<button type="submit" class="pf-btn">Send</button>
+<p class="pf-ok" id="pfok" hidden>Thank you. We have your message and will reply within two working days.</p>
+<p class="pf-err" id="pferr" hidden>Something went wrong. Please write to hello@vanderpoelagency.com instead.</p>
+</form>
+</div>
 </section>
+<script>
+(function(){
+var f=document.getElementById('pf');if(!f)return;
+var ok=document.getElementById('pfok'),er=document.getElementById('pferr');
+f.addEventListener('submit',function(e){e.preventDefault();er.hidden=true;
+var d=new URLSearchParams(new FormData(f)).toString();
+fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d}).then(function(r){
+if(r.ok){f.reset();ok.hidden=false;}else{er.hidden=false;}}).catch(function(){er.hidden=false;});});
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+if(!SR)return;
+var box=document.getElementById('pfvoice'),btn=document.getElementById('pfspeak'),msg=document.getElementById('pfmsg'),lang=document.getElementById('pflang');
+box.hidden=false;var rec=null,on=false,base='';
+function stop(){on=false;btn.textContent='\u25CF Speak your project';btn.classList.remove('live');}
+btn.addEventListener('click',function(){
+if(on&&rec){rec.stop();return;}
+rec=new SR();rec.lang=lang.value;rec.interimResults=true;rec.continuous=true;
+base=msg.value?msg.value.replace(/\s+$/,'')+' ':'';
+rec.onresult=function(ev){var t='';for(var i=0;i<ev.results.length;i++){t+=ev.results[i][0].transcript;}msg.value=base+t;};
+rec.onend=stop;rec.onerror=stop;
+try{rec.start();on=true;btn.textContent='\u25A0 Stop';btn.classList.add('live');}catch(x){stop();}});
+})();
+</script>
 
 <footer><span>Vanderpoel Agency</span><span>Stockholm · 59.33°N</span></footer>
 
