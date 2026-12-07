@@ -300,21 +300,13 @@ h1::after{content:"";display:block;width:64px;height:1px;background:#7d1424;marg
 <div class="rv"><a class="f" href="mailto:hello@vanderpoelagency.com">Let's talk →</a></div>
 <div class="pform rv" id="project">
 <h2 class="f">Tell us about your project</h2>
-<p class="pf-lead">Say it out loud or write it down. A few words is enough. We reply within two working days.</p>
+<p class="pf-lead">What it is, when, where and roughly how many guests. We reply within two working days.</p>
 <form name="project" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" id="pf">
 <input type="hidden" name="form-name" value="project">
 <p class="hp" aria-hidden="true"><label>Do not fill this in <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-<div class="pf-voice" id="pfvoice" hidden>
-<button type="button" id="pfspeak" class="pf-btn ghost">&#9679; Speak your project</button>
-<select id="pflang" aria-label="Language"><option value="en-US">English</option><option value="sv-SE">Svenska</option></select>
-<span class="pf-note">Your browser turns your voice into text. Nothing is saved or sent until you press Send.</span>
-</div>
+
 <label>Your project, in your own words<textarea name="message" rows="6" id="pfmsg" required></textarea></label>
-<div class="pf-row"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label></div>
-<div class="pf-row"><label>The occasion<input name="occasion" placeholder="Gala, launch, concert, workshop..."></label><label>When and where<input name="when_where"></label></div>
-<label>Roughly how many guests<input name="guests" inputmode="numeric"></label>
-
-
+<div class="pf-row"><label>Your name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label></div>
 <button type="submit" class="pf-btn">Send</button>
 <p class="pf-ok" id="pfok" hidden>Thank you. We have your message and will reply within two working days.</p>
 <p class="pf-err" id="pferr" hidden>Something went wrong. Please write to hello@vanderpoelagency.com instead.</p>
@@ -329,18 +321,6 @@ f.addEventListener('submit',function(e){e.preventDefault();er.hidden=true;
 var d=new URLSearchParams(new FormData(f)).toString();
 fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:d}).then(function(r){
 if(r.ok){f.reset();ok.hidden=false;}else{er.hidden=false;}}).catch(function(){er.hidden=false;});});
-var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-if(!SR)return;
-var box=document.getElementById('pfvoice'),btn=document.getElementById('pfspeak'),msg=document.getElementById('pfmsg'),lang=document.getElementById('pflang');
-box.hidden=false;var rec=null,on=false,base='';
-function stop(){on=false;btn.textContent='\u25CF Speak your project';btn.classList.remove('live');}
-btn.addEventListener('click',function(){
-if(on&&rec){rec.stop();return;}
-rec=new SR();rec.lang=lang.value;rec.interimResults=true;rec.continuous=true;
-base=msg.value?msg.value.replace(/\s+$/,'')+' ':'';
-rec.onresult=function(ev){var t='';for(var i=0;i<ev.results.length;i++){t+=ev.results[i][0].transcript;}msg.value=base+t;};
-rec.onend=stop;rec.onerror=stop;
-try{rec.start();on=true;btn.textContent='\u25A0 Stop';btn.classList.add('live');}catch(x){stop();}});
 })();
 </script>
 
